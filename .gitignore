@@ -1,0 +1,6 @@
+.vs/
+*.opendb
+*.db
+*.VC.db
+*x64/
+Debug
